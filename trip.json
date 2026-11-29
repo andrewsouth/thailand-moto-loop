@@ -1,0 +1,24 @@
+{
+  "slug": "thailand-moto-loop",
+  "title": "Ride Northern Thailand",
+  "summary": "An 8-day adventure motorcycle tour of the Mae Hong Son Loop from Chiang Mai: about 1,000 km of mountain roads, caves, hill-tribe villages, and Doi Inthanon at sunrise.",
+  "status": "planning",
+  "type": "personal",
+  "themes": ["motorcycle", "mountains", "temples", "road trip"],
+  "when": "November to February (dates open)",
+  "start": "",
+  "end": "",
+  "group": "A small group of riders",
+  "stops": [
+    {"name": "Chiang Mai", "country": "Thailand", "lat": 18.7883, "lng": 98.9853},
+    {"name": "Pai", "country": "Thailand", "lat": 19.3587, "lng": 98.4417},
+    {"name": "Mae Hong Son", "country": "Thailand", "lat": 19.3013, "lng": 97.9685},
+    {"name": "Khun Yuam", "country": "Thailand", "lat": 18.8269, "lng": 97.9333},
+    {"name": "Doi Inthanon", "country": "Thailand", "lat": 18.5880, "lng": 98.4870}
+  ],
+  "cover": "images/cover1.jpg",
+  "cover_caption": "Sunflowers at Doi Mae U-Kho, by Prawit thawonsak (CC BY-SA 4.0)",
+  "site": "https://andrewsouth.github.io/thailand-moto-loop/",
+  "visibility": "public",
+  "notes": "Card for the travel atlas (andrewsouth/travel). Update status and dates here, then run ./travel add ../thailand-moto-loop from the travel repo."
+}
