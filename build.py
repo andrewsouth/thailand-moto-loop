@@ -44,6 +44,7 @@ svg = (here / "map" / "map.svg").read_text().replace("{{basemap}}", "map/basemap
 def nav(current):
     links = "".join(
         f'<a class="pg" href="{f}"{" aria-current=page" if f == current else ""}>{label}</a>' for f, label in PAGES)
+    links += '<a class="pg" href="ride-northern-thailand.pdf" download="Ride Northern Thailand.pdf">PDF &#8595;</a>'
     return f'<nav class="sitenav" aria-label="Site"><div class="in"><a class="brand" href="index.html">Ride Northern Thailand</a>{links}</div></nav>'
 
 
