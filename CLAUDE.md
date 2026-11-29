@@ -11,3 +11,4 @@ Public GitHub Pages site for a future group motorcycle trip (Mae Hong Son Loop, 
 - Style: AJS (Georgia headings, Arial body, navy). Tour page palette: ink #18263a, gold #a5803c, road #9b3b2e.
 - Trip decisions and open questions: `docs/claude-notes/trip-notes.md`.
 - Before this repo existed, the trip was built as two Claude artifacts (flyer https://claude.ai/artifact/AjUs1UGkRGAYr7Ac5LsTzP, shared with outside people; planner https://claude.ai/artifact/47uoAV1oFdj8Bgt7ndSFNq). The website is now the main copy.
+- Copies of the key files (brochure PDF, route map, trip notes) are in Andrew's personal Google Drive at `My Drive/Personal/Ride Northern Thailand/` (copied Nov 28, 2026). When the brochure, map, or notes change, re-copy them there.
